@@ -13,7 +13,7 @@ jobs:
     steps:
     - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
     - name: Install Hatch
-      uses: pypa/hatch@f647ed70d49adb885f53a27d1c7f5bdaeacf2c60 # install
+      uses: pypa/hatch@1c37a87f6963361f9d6829f5cf11ad717a0e1f87 # install
     - name: Lint and typecheck
       run: |
         hatch check code
@@ -40,7 +40,7 @@ jobs:
     steps:
     - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
     - name: Install Hatch
-      uses: pypa/hatch@f647ed70d49adb885f53a27d1c7f5bdaeacf2c60 # install
+      uses: pypa/hatch@1c37a87f6963361f9d6829f5cf11ad717a0e1f87 # install
     - name: mint API token
       id: mint-token
       run: |
